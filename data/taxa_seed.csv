@@ -1,0 +1,99 @@
+scientific_name,common_name,rank,kingdom,phylum,parent_name,ncbi_taxid
+Animalia,Animals,kingdom,Animalia,,Eukaryota,33208
+Plantae,Plants,kingdom,Plantae,,Eukaryota,33090
+Fungi,Fungi,kingdom,Fungi,,Eukaryota,4751
+Bacteria,Bacteria,kingdom,Bacteria,,Bacteria,2
+Archaea,Archaea,kingdom,Archaea,,Archaea,2157
+Protista,Protists,kingdom,Protista,,Eukaryota,
+Chordata,Chordates,phylum,Animalia,Chordata,Animalia,7711
+Arthropoda,Arthropods,phylum,Animalia,Arthropoda,Animalia,6656
+Mollusca,Molluscs,phylum,Animalia,Mollusca,Animalia,6447
+Nematoda,Roundworms,phylum,Animalia,Nematoda,Animalia,6231
+Proteobacteria,Proteobacteria,phylum,Bacteria,Proteobacteria,Bacteria,1224
+Firmicutes,Firmicutes,phylum,Bacteria,Firmicutes,Bacteria,1239
+Actinobacteria,Actinobacteria,phylum,Bacteria,Actinobacteria,Bacteria,201174
+Ascomycota,Sac fungi,phylum,Fungi,Ascomycota,Fungi,4890
+Basidiomycota,Club fungi,phylum,Fungi,Basidiomycota,Fungi,5204
+Streptophyta,Land plants,phylum,Plantae,Streptophyta,Plantae,35493
+Mammalia,Mammals,class,Animalia,Chordata,Chordata,40674
+Aves,Birds,class,Animalia,Chordata,Chordata,8782
+Reptilia,Reptiles,class,Animalia,Chordata,Chordata,8504
+Amphibia,Amphibians,class,Animalia,Chordata,Chordata,8292
+Actinopterygii,Ray-finned fish,class,Animalia,Chordata,Chordata,7898
+Insecta,Insects,class,Animalia,Arthropoda,Arthropoda,50557
+Gammaproteobacteria,,class,Bacteria,Proteobacteria,Proteobacteria,1236
+Bacilli,,class,Bacteria,Firmicutes,Firmicutes,91061
+Primates,Primates,order,Animalia,Chordata,Mammalia,9443
+Rodentia,Rodents,order,Animalia,Chordata,Mammalia,9989
+Carnivora,Carnivores,order,Animalia,Chordata,Mammalia,33554
+Diptera,True flies,order,Animalia,Arthropoda,Insecta,7147
+Enterobacterales,,order,Bacteria,Proteobacteria,Gammaproteobacteria,91347
+Hominidae,Great apes,family,Animalia,Chordata,Primates,9604
+Muridae,Mice and rats,family,Animalia,Chordata,Rodentia,10066
+Canidae,Dog family,family,Animalia,Chordata,Carnivora,9608
+Felidae,Cat family,family,Animalia,Chordata,Carnivora,9681
+Drosophilidae,Fruit flies,family,Animalia,Arthropoda,Diptera,7214
+Enterobacteriaceae,,family,Bacteria,Proteobacteria,Enterobacterales,543
+Saccharomycetaceae,,family,Fungi,Ascomycota,Saccharomycetales,4893
+Homo,Humans,genus,Animalia,Chordata,Hominidae,9605
+Pan,Chimpanzees,genus,Animalia,Chordata,Hominidae,9596
+Mus,Mice,genus,Animalia,Chordata,Muridae,10088
+Rattus,Rats,genus,Animalia,Chordata,Muridae,10114
+Canis,Dogs and wolves,genus,Animalia,Chordata,Canidae,9611
+Felis,Small cats,genus,Animalia,Chordata,Felidae,9682
+Drosophila,Fruit flies,genus,Animalia,Arthropoda,Drosophilidae,7215
+Escherichia,,genus,Bacteria,Proteobacteria,Enterobacteriaceae,561
+Salmonella,,genus,Bacteria,Proteobacteria,Enterobacteriaceae,590
+Staphylococcus,,genus,Bacteria,Firmicutes,Staphylococcaceae,1279
+Streptococcus,,genus,Bacteria,Firmicutes,Streptococcaceae,1301
+Lactobacillus,,genus,Bacteria,Firmicutes,Lactobacillaceae,1578
+Bacillus,,genus,Bacteria,Firmicutes,Bacillaceae,1386
+Mycobacterium,,genus,Bacteria,Actinobacteria,Mycobacteriaceae,1763
+Saccharomyces,,genus,Fungi,Ascomycota,Saccharomycetaceae,4930
+Candida,,genus,Fungi,Ascomycota,Debaryomycetaceae,1535326
+Arabidopsis,,genus,Plantae,Streptophyta,Brassicaceae,3701
+Oryza,Rice,genus,Plantae,Streptophyta,Poaceae,4527
+Zea,Corn,genus,Plantae,Streptophyta,Poaceae,4575
+Homo sapiens,Human,species,Animalia,Chordata,Homo,9606
+Pan troglodytes,Chimpanzee,species,Animalia,Chordata,Pan,9598
+Pan paniscus,Bonobo,species,Animalia,Chordata,Pan,9597
+Gorilla gorilla,Western gorilla,species,Animalia,Chordata,Gorilla,9593
+Mus musculus,House mouse,species,Animalia,Chordata,Mus,10090
+Rattus norvegicus,Brown rat,species,Animalia,Chordata,Rattus,10116
+Canis lupus,Gray wolf,species,Animalia,Chordata,Canis,9612
+Canis familiaris,Domestic dog,species,Animalia,Chordata,Canis,9615
+Felis catus,Domestic cat,species,Animalia,Chordata,Felis,9685
+Panthera leo,Lion,species,Animalia,Chordata,Panthera,9689
+Panthera tigris,Tiger,species,Animalia,Chordata,Panthera,9694
+Bos taurus,Cattle,species,Animalia,Chordata,Bos,9913
+Sus scrofa,Wild boar,species,Animalia,Chordata,Sus,9823
+Ovis aries,Domestic sheep,species,Animalia,Chordata,Ovis,9940
+Danio rerio,Zebrafish,species,Animalia,Chordata,Danio,7955
+Xenopus laevis,African clawed frog,species,Animalia,Chordata,Xenopus,8355
+Gallus gallus,Chicken,species,Animalia,Chordata,Gallus,9031
+Drosophila melanogaster,Fruit fly,species,Animalia,Arthropoda,Drosophila,7227
+Caenorhabditis elegans,Nematode worm,species,Animalia,Nematoda,Caenorhabditis,6239
+Apis mellifera,Western honey bee,species,Animalia,Arthropoda,Apis,7460
+Escherichia coli,E. coli,species,Bacteria,Proteobacteria,Escherichia,562
+Salmonella enterica,,species,Bacteria,Proteobacteria,Salmonella,28901
+Staphylococcus aureus,Golden staph,species,Bacteria,Firmicutes,Staphylococcus,1280
+Streptococcus pneumoniae,Pneumococcus,species,Bacteria,Firmicutes,Streptococcus,1313
+Streptococcus pyogenes,Group A strep,species,Bacteria,Firmicutes,Streptococcus,1314
+Lactobacillus acidophilus,,species,Bacteria,Firmicutes,Lactobacillus,1579
+Bacillus subtilis,,species,Bacteria,Firmicutes,Bacillus,1423
+Mycobacterium tuberculosis,TB bacterium,species,Bacteria,Actinobacteria,Mycobacterium,1773
+Helicobacter pylori,,species,Bacteria,Proteobacteria,Helicobacter,210
+Pseudomonas aeruginosa,,species,Bacteria,Proteobacteria,Pseudomonas,287
+Saccharomyces cerevisiae,Baker's yeast,species,Fungi,Ascomycota,Saccharomyces,4932
+Candida albicans,,species,Fungi,Ascomycota,Candida,5476
+Aspergillus niger,Black mold,species,Fungi,Ascomycota,Aspergillus,5061
+Neurospora crassa,Red bread mold,species,Fungi,Ascomycota,Neurospora,5141
+Schizosaccharomyces pombe,Fission yeast,species,Fungi,Ascomycota,Schizosaccharomyces,4896
+Arabidopsis thaliana,Thale cress,species,Plantae,Streptophyta,Arabidopsis,3702
+Oryza sativa,Rice,species,Plantae,Streptophyta,Oryza,4530
+Zea mays,Maize,species,Plantae,Streptophyta,Zea,4577
+Solanum lycopersicum,Tomato,species,Plantae,Streptophyta,Solanum,4081
+Nicotiana tabacum,Tobacco,species,Plantae,Streptophyta,Nicotiana,4097
+Plasmodium falciparum,Malaria parasite,species,Protista,Apicomplexa,Plasmodium,5833
+Dictyostelium discoideum,Slime mold,species,Protista,Amoebozoa,Dictyostelium,44689
+Chlamydomonas reinhardtii,Green alga,species,Plantae,Chlorophyta,Chlamydomonas,3055

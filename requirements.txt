@@ -1,0 +1,7 @@
+fastapi>=0.110
+uvicorn[standard]>=0.27
+sqlmodel>=0.0.14
+dash>=2.16
+dash-bootstrap-components>=1.5
+requests>=2.31
+pandas>=2.0
